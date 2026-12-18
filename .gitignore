@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# o modelo SEM valores vai para o Git; os arquivos com valores nunca
+!.env.exemplo
+
+# cadastro de usuários (dados reais, nunca no Git)
+/dados/usuarios.json
+/dados/usuarios.json.tmp

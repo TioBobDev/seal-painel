@@ -1,0 +1,103 @@
+/* SEAL no iPhone — Home Care (prefixo hc-). Só o que não tem par no Bloqueômetro: o título com o ladrilho, o item da Atenção, a Lista
+   (os chips, a ordem e as páginas), a ficha (a linha do tempo e o link do TJMT) e o custo por ano. Cartões, grades, mapa, barras de
+   complexidade e avisos vêm das classes do próprio app e do Bloqueômetro (bq-*, em bloqueometro.css), então a tela segue o mesmo tom
+   nos dois temas. Sem cor de categoria: o rosa do home care só aparece no gráfico do Bloqueômetro. */
+
+/* o título com o ladrilho e, na aba Atenção, o ponto do "Agora" */
+.hc-titulo .lad { width: 30px; height: 30px; border-radius: 8px; flex: none; }
+.hc-titulo .lad img { border-radius: inherit; }
+.hc-titulo .mono { font-size: 17px; letter-spacing: -.03em; }
+.hc-ponto { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); margin-left: 5px; vertical-align: 2px; }
+
+/* o herói do custo: os números do topo, como no Bloqueômetro */
+.hc-heroi .valor { margin-bottom: 6px; }
+.hc-heroi .mini b { font-size: 15px; white-space: nowrap; }
+
+/* o custo por ano: as barras do Bloqueômetro, o ano corrente em primária e a projeção tracejada */
+.hc-barra { fill: #9CCFC9; }
+.hc-barra.parcial { fill: var(--primaria); }
+.hc-proj { fill: var(--primaria); fill-opacity: .12; stroke: var(--primaria); stroke-dasharray: 2 2; stroke-width: .8; }
+
+/* a grade de quem é a conta: a linha de apoio de cada número, menor, como as do Bloqueômetro */
+.hc-sub { display: block; font-size: 11.5px; color: var(--texto-2); margin-top: 2px; }
+
+/* a grade da ficha lê texto (município, empresa) na letra do app, e número e data em monoespaçada; o .hc-tx repetido vence a regra do Bloqueômetro (.bq-grade b) */
+.hc-tx.hc-tx { font: 600 14px/1.3 var(--sans); letter-spacing: 0; }
+
+/* a Atenção: o item é um cartão do app, com o título, a etiqueta e o valor; sem borda colorida */
+.hc-item { display: block; width: 100%; text-align: left; color: inherit; }
+.hc-item-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.hc-item-topo b { font-size: 15px; line-height: 1.3; }
+.hc-item-topo .etq { flex: none; }
+.hc-item-valor { margin-top: 6px; font-size: 17px; font-weight: 700; letter-spacing: -.02em; }
+.hc-item-valor small { font-size: 12px; font-weight: 400; color: var(--texto-2); }
+.hc-item p { margin: 6px 0 0; font-size: 13px; color: var(--texto-2); line-height: 1.4; }
+.hc-ver { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 8px; font-size: 13px; font-weight: 600; color: var(--primaria); }
+
+/* a Lista: os chips do app, a busca, a ordem e as páginas */
+.hc-chips { margin-top: 6px; }
+.hc-ordem { margin-top: 10px; }
+.hc-link { background: none; border: 0; color: var(--primaria); font-weight: 600; font-size: 13px; padding: 0; cursor: pointer; text-decoration: none; }
+.hc-proc-topo { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.hc-proc-topo b { flex: none; font-size: 15px; letter-spacing: -.02em; }
+.hc-proc-topo b small { font-size: 11px; font-weight: 400; color: var(--texto-2); margin-left: 1px; }
+.hc-proc-onde { margin-top: 5px; font-size: 13.5px; color: var(--texto-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hc-pag { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 8px 0; font-size: 13px; color: var(--texto-2); }
+.hc-pag .botao { height: 38px; padding: 0 16px; }
+.hc-pag .botao:disabled { opacity: .4; }
+
+/* a ficha: a linha do tempo (um ponto por marco; o óbito em coral) e o prazo que vence em até 2 dias */
+.hc-tempo { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--traco); display: grid; gap: 10px; }
+.hc-tempo li { position: relative; font-size: 13.5px; line-height: 1.35; }
+.hc-tempo li::before { content: ""; position: absolute; left: -20px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: var(--primaria); border: 2px solid var(--branco); }
+.hc-tempo li.hc-t-coral::before { background: var(--coral); }
+.hc-tempo li span { display: block; font-size: 11.5px; color: var(--texto-3); }
+.hc-pz-perto { color: var(--coral-t); font-weight: 700; }
+.hc-link.cartao { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--primaria); text-decoration: none; }
+
+/* o alerta "Agora": é um botão do app (o aviso âmbar), com o texto à esquerda e a seta à direita */
+.hc-agora { width: 100%; text-align: left; align-items: center; }
+.hc-agora > div { flex: 1; min-width: 0; }
+.hc-agora .chev { margin-left: auto; }
+
+/* a frase "prescreve R$ … em 12 meses": texto pequeno âmbar, sem caixa e sem monoespaçada */
+.hc-prescreve { display: block; font: 500 12px/1.3 var(--sans); color: var(--ambar-t); margin-top: 2px; white-space: normal; overflow: visible; text-overflow: clip; }
+
+/* a seção recolhível (Empresas): o título é o cabeçalho de seção do app, com o toque para abrir */
+.hc-det > summary { list-style: none; cursor: pointer; }
+.hc-det > summary::-webkit-details-marker { display: none; }
+.hc-det > summary.secao { display: flex; justify-content: space-between; align-items: baseline; }
+.hc-det > summary.secao::after { content: ""; width: 7px; height: 7px; margin: 0 4px 3px 10px; border-right: 2px solid var(--texto-3); border-bottom: 2px solid var(--texto-3); transform: rotate(45deg); flex: none; align-self: center; }
+.hc-det[open] > summary.secao::after { transform: rotate(-135deg); margin-bottom: -3px; }
+
+/* o resumo do topo (quatro cartões de número, como o Início): a folga até o cartão seguinte */
+.hc-kpis { margin-bottom: 10px; }
+
+/* a direção "decisão primeiro": o impacto do dia num cartão escuro (o mesmo tom do Início ao vivo), com os números em mono */
+.hc-hero { border-radius: 8px; padding: 16px 16px 14px; margin-bottom: 14px; color: #F2FBFA; background: linear-gradient(135deg, #0B2A2E 0%, #0E7C72 100%); box-shadow: 0 2px 10px rgba(11, 42, 46, .18); }
+.hc-hero-rot { font: 700 11px/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: #A9E9DF; }
+.hc-hero-valor { margin-top: 8px; font: 800 36px/1.05 var(--mono); letter-spacing: -.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hc-hero-cur { font: 600 17px var(--mono); color: #A9E9DF; margin-right: 6px; }
+.hc-hero-un { font: 600 15px var(--mono); color: #A9E9DF; margin-left: 4px; }
+.hc-hero-linha { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); display: flex; flex-wrap: wrap; gap: 6px 14px; font: 500 13px/1.3 var(--sans); color: #CDEFEA; }
+.hc-hero-linha b { font: 700 14px var(--mono); color: #fff; margin-right: 3px; }
+
+/* pede providência: cada item é uma linha com o número e o botão "Ver" (leva à Lista já filtrada) */
+.hc-acao .tx b { font-size: 15px; }
+.hc-acao .tx small { white-space: normal; overflow: visible; text-overflow: clip; }
+.hc-acao-dir { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex: none; }
+.hc-ver { height: 32px; padding: 0 14px; border-radius: 8px; border: 0; background: var(--primaria); color: #fff; font: 600 13px var(--sans); cursor: pointer; }
+.hc-vazio { color: var(--texto-2); font-size: 14px; }
+
+/* baixa por município: barras finas, o nome e o valor de 5 anos */
+.hc-rank { margin-bottom: 12px; }
+.hc-rank-topo { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font: 500 14px/1.3 var(--sans); }
+.hc-rank-topo small { color: var(--texto-2); font-size: 12px; margin-left: 4px; }
+.hc-rank .bq-trilho { height: 8px; margin-top: 6px; }
+
+/* onde estão: os dois números do polo e do que fica fora dele */
+.hc-disp { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.hc-disp > div { background: var(--porcelana); border-radius: 8px; padding: 10px 12px; }
+.hc-disp small { display: block; font-size: 11.5px; color: var(--texto-2); }
+.hc-disp b { display: block; margin-top: 3px; font: 700 18px var(--mono); }
+.hc-disp span { display: block; font-size: 12px; color: var(--texto-2); margin-top: 2px; }

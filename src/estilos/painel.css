@@ -1,0 +1,49 @@
+/* Só do painel web (o resto vem do SEAL): o botão "Sair" da barra de abas, no mesmo jeito das outras abas */
+.abas button { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 4px 0 6px; color: #6B7A7C; font-size: 11px; font-weight: 500; }
+.abas button .lad { width: 26px; height: 26px; border-radius: 7px; background: #CBD5E1; color: #0B2A2E; display: grid; place-items: center; font-size: 15px; opacity: .78; }
+
+/* Tela de usuários */
+.admin { max-width: 640px; margin: 0 auto; padding: 16px 12px 96px; }
+.admin h1 { font-size: 20px; margin: 8px 0; }
+.admin h2 { font-size: 15px; margin: 0 0 6px; word-break: break-all; }
+.admin .cartao { margin-bottom: 12px; padding: 14px; }
+.admin form { display: grid; gap: 8px; margin-top: 8px; }
+.admin input[type=text], .admin input[type=email], .admin input:not([type]) { width: 100%; padding: 10px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 16px; }
+.admin-marcas { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+.admin-inativo { font-size: 11px; background: #FDE68A; border-radius: 6px; padding: 1px 6px; margin-left: 6px; }
+.admin-remover { justify-self: start; color: #B42318; font-size: 13px; padding: 6px 0; }
+.admin-hist { margin: 0; padding-left: 18px; font-size: 12px; color: #475569; }
+
+/* Formulários de entrada e troca de senha */
+.entrada { display: grid; gap: 12px; text-align: left; }
+.entrada label { display: grid; gap: 4px; font-size: 13px; color: #475569; }
+.entrada input { padding: 11px; border: 1px solid #CBD5E1; border-radius: 8px; font-size: 16px; }
+.entrada .botao { margin-top: 4px; }
+.admin-senha { font-size: 18px; font-weight: 700; letter-spacing: .5px; user-select: all; }
+.botao-google { display: block; padding: 11px; border: 1px solid #CBD5E1; border-radius: 8px; color: #0B2A2E; font-weight: 600; text-decoration: none; background: #fff; }
+
+/* Aviso de instalar o app (PWA) */
+.instalar { position: fixed; left: 10px; right: 10px; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 50; display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px; background: #0B2A2E; color: #fff; border-radius: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.28); }
+.instalar-texto { display: grid; gap: 2px; font-size: 13px; line-height: 1.3; }
+.instalar-texto strong { font-size: 14px; }
+.instalar-botoes { display: flex; gap: 8px; flex-shrink: 0; }
+.instalar-sim { background: #fff; color: #0B2A2E; font-weight: 700; border-radius: 9px; padding: 8px 14px; }
+.instalar-nao { color: #CBD5E1; padding: 8px 6px; font-size: 13px; }
+
+/* Campo de senha com "Mostrar/Ocultar" */
+.campo-senha { position: relative; display: block; }
+.campo-senha input { width: 100%; padding-right: 84px; }
+.campo-senha-olho { position: absolute; right: 6px; top: 50%; transform: translateY(-50%); padding: 6px 10px; font-size: 13px; font-weight: 600; color: #0F766E; border-radius: 8px; }
+
+/* Instalar o app: passo a passo em folha */
+.instalar-fundo { position: fixed; inset: 0; z-index: 60; background: rgba(8, 20, 22, .55); display: flex; align-items: flex-end; justify-content: center; }
+.instalar-folha { width: 100%; max-width: 520px; background: #fff; color: #0B2A2E; border-radius: 18px 18px 0 0; padding: 20px 18px calc(20px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.instalar-folha strong { font-size: 18px; }
+.instalar-passos { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.instalar-passos li { display: flex; gap: 12px; align-items: flex-start; font-size: 15px; line-height: 1.35; }
+.instalar-ico, .instalar-n { flex: 0 0 34px; width: 34px; height: 34px; padding: 6px; border-radius: 10px; background: #E6F2F1; color: #0F766E; }
+.instalar-n { display: grid; place-items: center; font-weight: 700; padding: 0; }
+.instalar-outra { margin: 0; font-size: 15px; line-height: 1.4; }
+.instalar-sim.grande { background: #0F766E; color: #fff; padding: 14px; font-size: 16px; }
+.instalar-fechar { background: #0B2A2E; color: #fff; font-weight: 700; border-radius: 12px; padding: 13px; font-size: 15px; }
+.instalar-aviso { display: block; margin: 20px auto 0; padding: 12px 18px; border-radius: 12px; background: #E6F2F1; color: #0F766E; font-weight: 600; font-size: 14px; }
